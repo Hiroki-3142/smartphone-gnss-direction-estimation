@@ -1,6 +1,0 @@
-scenario,A1_begin_s,A1_end_s,B_begin_s,B_end_s,A2_begin_s,A2_end_s
-A_W_R2_extra_final,11.26,71.64,82.45,142.77,154.13,214.5
-B_adjacent_interpolation_PRIMARY,12.52,72.97,84.65,145.02,157.51,217.93
-C_S_R3_adjusted,12.93,73.33,84.56,144.95,157.29,217.64
-D_W_R2_extra_initial,15.26,75.64,86.45,146.77,158.13,218.5
-E_W_R1_adjusted,12.76,73.26,84.97,145.37,158.02,218.47
